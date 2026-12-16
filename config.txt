@@ -1,0 +1,9 @@
+# Caminhos dos novos executaveis (em branco = busca automaticamente na propria pasta C:\AtualizaAgente)
+ArquivoOrigemAgente=
+ArquivoOrigemAtualizaCL=
+
+# Filtro de clientes: aceita "TODOS", um unico nome ou varios separados por virgula
+FiltroCliente=TODOS
+
+# Versoes do AC.exe permitidas (separe por virgula, aceita curinga * ou "TODOS")
+VersoesACCompativeis=8.30.4.*

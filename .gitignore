@@ -1,0 +1,11 @@
+# Executáveis e binários temporários
+*.exe
+*.$$$
+
+# Logs e relatórios gerados pelos scripts
+*.log
+Log_*.txt
+Mapeamento_*.txt
+
+# Opcional: descomente a linha abaixo se quiser ignorar também o config.txt local
+# config.txt
